@@ -23,7 +23,7 @@
 #
 
 #
-# Copyright (c) 2012 Qualcomm Atheros, Inc.
+# Copyright (c) 2012, The Linux Foundation. All rights reserved.
 # Qualcomm Atheros, Inc. chooses to take this license under version 2 of the GNU Public License.
 # All distributions are made under this license.
 #
