@@ -1,6 +1,5 @@
 /* packet-ieee19051.c
  * Routines for IEEE 1905.1 dissection
- * Copyright 2011-2013 Qualcomm Atheros
  *
  * This program is free software; you can redistribute it and/or modify
  * it under the terms of the GNU General Public License version 2 as
@@ -17,7 +16,7 @@
  */
 
 /*
- * Copyright (c) 2013 Qualcomm Atheros, Inc.
+ * Copyright (c) 2013, The Linux Foundation. All rights reserved. 
  * Qualcomm Atheros, Inc. chooses to take this license under version 2 of the GNU Public License.
  * All distributions are made under this license.
  */
